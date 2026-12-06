@@ -14,17 +14,18 @@ html {
 body {
     width: 100%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: rgb(43, 95, 29);
-    color: #136e2e;
+    background-color: #E6E4DC;
+    color: #272A2D;
     line-height: 1.6;
 }
 
 /* HEADER */
 header {
-    background-color: oklch(80.721% 0.12997 198.671);
-    color: white;
+    background-color: #272A2D;
+    color: #E6E4DC;
     text-align: center;
     padding: 30px 15px;
+    border-bottom: 5px solid #EB5B38;
 }
 
 header h1 {
@@ -39,39 +40,43 @@ header h1 {
     width: calc(100% - 30px);
     margin: 40px auto;
     padding: 20px;
-    background-color: #fff;
+    background-color: #E6E4DC;
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(39, 42, 45, 0.15);
 }
 
 #room-selection h2 {
     font-size: 2rem;
     margin-bottom: 25px;
-    color: #214079;
+    color: #272A2D;
     text-align: center;
 }
 
 /* ROOM GRID */
 .room-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 300px), 1fr)
+    );
     gap: 30px;
 }
 
 .room-card {
-    background-color: #fff;
+    background-color: #FFFFFF;
     width: 100%;
     min-width: 0;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 10px rgba(39, 42, 45, 0.12);
     overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
     text-align: center;
 }
 
 .room-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 12px 30px rgba(39, 42, 45, 0.2);
 }
 
 /* ROOM IMAGES */
@@ -89,26 +94,26 @@ header h1 {
     font-size: 1.6rem;
     font-weight: 600;
     margin-top: 20px;
-    color: #2c3e50;
+    color: #272A2D;
 }
 
 .room-card p {
     font-size: 1rem;
-    color: #136e2e;
+    color: #272A2D;
     margin: 15px;
 }
 
 .price {
     font-size: 1.3rem;
     font-weight: 700;
-    color: #152997;
+    color: #347CCB;
     margin-bottom: 20px;
 }
 
 /* BUTTONS */
 .room-card button {
-    background-color: #0cccfc;
-    color: white;
+    background-color: #EB5B38;
+    color: #FFFFFF;
     padding: 12px 20px;
     font-size: 1rem;
     border: none;
@@ -119,33 +124,33 @@ header h1 {
 }
 
 .room-card button:hover {
-    background-color: #18afca;
+    background-color: #272A2D;
 }
 
 .room-card button:active {
-    background-color: #1d74b8;
+    background-color: #347CCB;
 }
 
 /* PAYMENT FORM */
 .room-card .payment-form {
-    background-color: #f9f9f9;
+    background-color: #E6E4DC;
     padding: 15px;
     margin: 20px;
-    border: 1px solid #317511;
+    border: 1px solid #347CCB;
     border-radius: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 6px rgba(39, 42, 45, 0.08);
     text-align: left;
 }
 
 .room-card .payment-form h4 {
     font-size: 1.2rem;
-    color: #2c3e50;
+    color: #272A2D;
     margin-bottom: 15px;
 }
 
 .room-card .payment-form label {
     font-size: 1rem;
-    color: #333;
+    color: #272A2D;
     display: block;
     margin-bottom: 5px;
 }
@@ -155,14 +160,16 @@ header h1 {
     width: 100%;
     padding: 10px;
     font-size: 1rem;
-    border: 2px solid hsl(60, 10%, 94%);
+    background-color: #FFFFFF;
+    color: #272A2D;
+    border: 2px solid #E6E4DC;
     border-radius: 5px;
     margin-bottom: 15px;
 }
 
 .room-card .payment-form button {
-    background-color: #27ae60;
-    color: white;
+    background-color: #347CCB;
+    color: #FFFFFF;
     padding: 10px 18px;
     font-size: 1rem;
     border: none;
@@ -171,11 +178,11 @@ header h1 {
 }
 
 .room-card .payment-form button:hover {
-    background-color: #2ecc71;
+    background-color: #272A2D;
 }
 
 .room-card .payment-form button:active {
-    background-color: #1e8449;
+    background-color: #EB5B38;
 }
 
 /* INDIVIDUAL ROOM DETAILS */
@@ -184,9 +191,9 @@ header h1 {
     width: calc(100% - 30px);
     margin: 40px auto;
     padding: 20px;
-    background-color: #19b7df;
+    background-color: #347CCB;
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(39, 42, 45, 0.15);
 }
 
 .room-details-content {
@@ -203,7 +210,7 @@ header h1 {
     aspect-ratio: 5 / 4;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 10px rgba(39, 42, 45, 0.15);
 }
 
 .room-details-content div {
@@ -214,12 +221,12 @@ header h1 {
 .room-details-content h3 {
     font-size: 2rem;
     font-weight: 700;
-    color: #2c3e50;
+    color: #FFFFFF;
 }
 
 .room-details-content p {
     font-size: 1.2rem;
-    color: #7f8c8d;
+    color: #E6E4DC;
     line-height: 1.7;
 }
 
@@ -227,7 +234,7 @@ header h1 {
 .room-details-content .price {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #ffffff;
+    color: #FFFFFF;
     margin-top: 20px;
 }
 
@@ -241,13 +248,15 @@ form {
 
 form label {
     font-size: 1.1rem;
-    color: #333;
+    color: #272A2D;
 }
 
 form input {
     padding: 12px;
     font-size: 1rem;
-    border: 2px solid #6e8a22;
+    background-color: #FFFFFF;
+    color: #272A2D;
+    border: 2px solid #347CCB;
     border-radius: 5px;
     width: 100%;
     max-width: 100%;
@@ -259,8 +268,8 @@ form input[type="date"] {
 }
 
 form button {
-    background-color: #27ae60;
-    color: white;
+    background-color: #EB5B38;
+    color: #FFFFFF;
     padding: 12px 20px;
     font-size: 1.1rem;
     border: none;
@@ -270,17 +279,17 @@ form button {
 }
 
 form button:hover {
-    background-color: #2ecc71;
+    background-color: #272A2D;
 }
 
 form button:active {
-    background-color: #1e8449;
+    background-color: #347CCB;
 }
 
 /* BACK BUTTON */
 a button {
-    background-color: #239bd3;
-    color: white;
+    background-color: #347CCB;
+    color: #FFFFFF;
     padding: 12px 20px;
     font-size: 1rem;
     border: none;
@@ -291,19 +300,20 @@ a button {
 }
 
 a button:hover {
-    background-color: #3498db;
+    background-color: #EB5B38;
 }
 
 a button:active {
-    background-color: #e6e6e6;
+    background-color: #272A2D;
 }
 
 /* FOOTER */
 footer {
     text-align: center;
     padding: 30px 15px;
-    background-color: oklch(80.721% 0.12997 198.671);
-    color: #ffffff;
+    background-color: #272A2D;
+    color: #E6E4DC;
+    border-top: 5px solid #EB5B38;
 }
 
 footer p {
@@ -400,4 +410,4 @@ footer p {
     form button {
         width: 100%;
     }
-    }
+}
