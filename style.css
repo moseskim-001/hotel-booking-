@@ -1,16 +1,20 @@
 
-/* =================================
-   GENERAL RESET
-================================= */
+/* =====================================
+   HOTEL BOOKING WEBSITE
+   Updated Complete Stylesheet
+   ===================================== */
 
+/* 1. COLOUR PALETTE */
 :root {
     --orange: #EB5B38;
-    --dark: #272A2D;
+    --charcoal: #272A2D;
     --cream: #E6E4DC;
     --blue: #347CCB;
     --white: #FFFFFF;
+    --dark: #1B1D1F;
 }
 
+/* 2. GENERAL RESET */
 * {
     margin: 0;
     padding: 0;
@@ -18,447 +22,320 @@
 }
 
 html {
-    width: 100%;
-    overflow-x: hidden;
     scroll-behavior: smooth;
 }
 
 body {
-    width: 100%;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: var(--cream);
-    color: var(--dark);
+    color: var(--charcoal);
     line-height: 1.6;
 }
 
-/* =================================
-   HEADER
-================================= */
-
+/* 3. HEADER */
 header {
-    background-color: var(--dark);
+    background-color: var(--charcoal);
     color: var(--white);
-    text-align: center;
-    padding: 30px 15px;
+    padding: 22px 5%;
     border-bottom: 4px solid var(--orange);
 }
 
 header h1 {
-    font-size: 2.5rem;
-    font-weight: 600;
-    letter-spacing: 2px;
+    color: var(--orange);
+    font-size: 28px;
 }
 
-/* =================================
-   ROOM SELECTION
-================================= */
+header p {
+    color: var(--cream);
+}
 
-#room-selection {
+/* 4. NAVIGATION */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 12px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+/* 5. MAIN CONTENT */
+main {
+    width: 90%;
     max-width: 1200px;
-    width: calc(100% - 30px);
-    margin: 40px auto;
-    padding: 20px 10px;
+    margin: 35px auto;
+}
+
+h2 {
+    color: var(--charcoal);
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: var(--charcoal);
+    margin-bottom: 10px;
+}
+
+/* 6. ROOM SELECTION */
+#room-selection {
+    padding: 20px 0;
     background: transparent;
     box-shadow: none;
-    border-radius: 0;
+    border: none;
 }
-
-#room-selection h2 {
-    font-size: 2rem;
-    margin-bottom: 30px;
-    color: var(--dark);
-    text-align: center;
-}
-
-/* =================================
-   ROOM GRID
-================================= */
 
 .room-container {
     display: grid;
     grid-template-columns: repeat(
         auto-fit,
-        minmax(min(100%, 300px), 1fr)
+        minmax(250px, 1fr)
     );
-    gap: 30px;
+    gap: 25px;
 }
 
+/* 7. ROOM CARDS */
 .room-card {
-    width: 100%;
-    min-width: 0;
     background: transparent;
-    border-radius: 0;
-    box-shadow: none;
+    border: none;
+    border-radius: 10px;
     overflow: hidden;
-    text-align: center;
+    box-shadow: none;
     transition: transform 0.3s ease;
 }
 
 .room-card:hover {
-    transform: translateY(-4px);
-    box-shadow: none;
+    transform: translateY(-5px);
 }
 
-/* =================================
-   ROOM IMAGES
-================================= */
-
+/* 8. ROOM IMAGES */
 .room-image {
     display: block;
     width: 100%;
-    height: 220px;
+    height: 260px;
     object-fit: cover;
     object-position: center;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
-/* =================================
-   ROOM CONTENT
-================================= */
-
+/* 9. ROOM INFORMATION */
 .room-card h3 {
-    font-size: 1.6rem;
-    font-weight: 600;
-    margin-top: 15px;
-    color: var(--dark);
+    margin-top: 12px;
+    font-size: 21px;
 }
 
 .room-card p {
-    font-size: 1rem;
-    color: var(--dark);
-    margin: 12px 5px;
+    margin: 8px 0;
 }
 
-.price {
-    font-size: 1.3rem;
-    font-weight: 700;
+.room-price {
     color: var(--blue);
-    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: bold;
 }
 
-/* =================================
-   BUTTONS
-================================= */
-
-.room-card button,
-form button {
+/* 10. BUTTONS */
+button,
+.btn {
     background-color: var(--orange);
     color: var(--white);
-    padding: 12px 20px;
-    font-size: 1rem;
     border: none;
+    padding: 12px 22px;
     border-radius: 5px;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
 }
 
-.room-card button {
+button:hover,
+.btn:hover {
+    background-color: var(--charcoal);
+    color: var(--white);
+}
+
+/* 11. PAYMENT FORM */
+.payment-form {
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 20px 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.payment-form h2 {
     margin-bottom: 20px;
 }
-
-.room-card button:hover,
-form button:hover {
-    background-color: var(--dark);
-}
-
-.room-card button:active,
-form button:active {
-    background-color: var(--blue);
-}
-
-/* =================================
-   PAYMENT FORM
-================================= */
-
-.room-card .payment-form {
-    background: transparent;
-    padding: 10px;
-    margin: 10px;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-    text-align: left;
-}
-
-.room-card .payment-form h4 {
-    font-size: 1.2rem;
-    color: var(--dark);
-    margin-bottom: 15px;
-}
-
-.room-card .payment-form label {
-    font-size: 1rem;
-    color: var(--dark);
-    display: block;
-    margin-bottom: 5px;
-}
-
-.room-card .payment-form input,
-.room-card .payment-form select {
-    width: 100%;
-    padding: 11px;
-    font-size: 1rem;
-    background-color: var(--white);
-    color: var(--dark);
-    border: 1px solid #C9C7C0;
-    border-radius: 5px;
-    margin-bottom: 15px;
-}
-
-.room-card .payment-form button {
-    background-color: var(--blue);
-    color: var(--white);
-    padding: 10px 18px;
-    font-size: 1rem;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.room-card .payment-form button:hover {
-    background-color: var(--dark);
-}
-
-.room-card .payment-form button:active {
-    background-color: var(--orange);
-}
-
-/* =================================
-   INDIVIDUAL ROOM DETAILS
-================================= */
-
-#room-details {
-    max-width: 1200px;
-    width: calc(100% - 30px);
-    margin: 40px auto;
-    padding: 25px;
-    background-color: var(--blue);
-    border-radius: 8px;
-    box-shadow: none;
-}
-
-.room-details-content {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 30px;
-}
-
-#room-details .room-image {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    aspect-ratio: 5 / 4;
-    object-fit: cover;
-    border-radius: 8px;
-    box-shadow: none;
-}
-
-.room-details-content div {
-    flex: 1;
-    min-width: 0;
-}
-
-.room-details-content h3 {
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--white);
-}
-
-.room-details-content p {
-    font-size: 1.1rem;
-    color: var(--white);
-    line-height: 1.7;
-}
-
-/* ROOM PRICE */
-
-.room-details-content .price {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--white);
-    margin-top: 20px;
-}
-
-/* =================================
-   BOOKING FORMS
-================================= */
 
 form {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-top: 25px;
+    gap: 15px;
 }
 
-form label {
-    font-size: 1.1rem;
-    color: var(--dark);
+label {
+    font-weight: bold;
 }
 
-form input {
+input,
+select,
+textarea {
+    width: 100%;
     padding: 12px;
-    font-size: 1rem;
+    border: 1px solid #aaa;
+    border-radius: 5px;
     background-color: var(--white);
-    color: var(--dark);
-    border: 1px solid #C9C7C0;
-    border-radius: 5px;
-    width: 100%;
-    max-width: 100%;
+    color: var(--charcoal);
+    font-size: 15px;
+    outline: none;
 }
 
-form input[type="date"] {
-    width: 100%;
-    display: block;
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--blue);
 }
 
-form button {
-    background-color: var(--orange);
-    color: var(--white);
-    padding: 12px 20px;
-    font-size: 1.1rem;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* =================================
-   BACK BUTTON
-================================= */
-
-a button {
+/* 12. ROOM DETAILS */
+#room-details {
     background-color: var(--blue);
     color: var(--white);
-    padding: 12px 20px;
-    font-size: 1rem;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+#room-details h2,
+#room-details h3 {
+    color: var(--white);
+}
+
+.room-details-content {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#room-details .room-image {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+}
+
+#room-details p {
+    margin: 10px 0;
+}
+
+/* 13. BACK BUTTON */
+.back-button {
+    background-color: var(--charcoal);
+    color: var(--white);
     margin-top: 20px;
 }
 
-a button:hover {
+.back-button:hover {
     background-color: var(--orange);
 }
 
-a button:active {
-    background-color: var(--dark);
-}
-
-/* =================================
-   FOOTER
-================================= */
-
+/* 14. FOOTER */
 footer {
-    text-align: center;
-    padding: 30px 15px;
-    background-color: var(--dark);
+    background-color: var(--charcoal);
     color: var(--cream);
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 50px;
     border-top: 4px solid var(--orange);
 }
 
-footer p {
-    font-size: 1.1rem;
+footer a {
+    color: var(--orange);
+    text-decoration: none;
 }
 
-/* =================================
-   TABLETS AND MOBILE PHONES
-================================= */
+footer a:hover {
+    color: var(--white);
+}
 
-@media screen and (max-width: 768px) {
-
-    header {
-        padding: 20px 10px;
-    }
-
-    header h1 {
-        font-size: 1.7rem;
-        letter-spacing: 1px;
-    }
-
-    #room-selection,
-    #room-details {
-        width: calc(100% - 20px);
-        margin: 20px auto;
-        padding: 15px 5px;
-    }
-
-    #room-selection h2 {
-        font-size: 1.5rem;
+/* 15. RESPONSIVE DESIGN - TABLETS */
+@media (max-width: 768px) {
+    main {
+        width: 94%;
     }
 
     .room-container {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .room-card h3 {
-        font-size: 1.3rem;
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(220px, 1fr)
+        );
     }
 
     .room-image {
-        height: 220px;
+        height: 240px;
     }
 
     .room-details-content {
         flex-direction: column;
-        align-items: stretch;
-        gap: 20px;
-    }
-
-    #room-details {
-        padding: 15px;
+        align-items: flex-start;
     }
 
     #room-details .room-image {
-        width: 100%;
         max-width: 100%;
-        height: auto;
-    }
-
-    .room-details-content h3 {
-        font-size: 1.5rem;
-    }
-
-    .room-details-content p {
-        font-size: 1rem;
-    }
-
-    .room-card .payment-form {
-        margin: 5px;
-        padding: 10px;
-    }
-
-    footer {
-        padding: 20px 10px;
-    }
-
-    footer p {
-        font-size: 0.95rem;
     }
 }
 
-/* =================================
-   SMALL MOBILE PHONES
-================================= */
-
-@media screen and (max-width: 380px) {
+/* 16. RESPONSIVE DESIGN - PHONES */
+@media (max-width: 480px) {
+    header {
+        padding: 18px 4%;
+    }
 
     header h1 {
-        font-size: 1.4rem;
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .room-container {
+        grid-template-columns: 1fr;
     }
 
     .room-image {
-        height: 190px;
+        height: 250px;
     }
 
-    #room-selection h2 {
-        font-size: 1.3rem;
+    #room-details {
+        padding: 18px;
     }
 
-    .room-card button,
-    form button {
+    button,
+    .btn {
         width: 100%;
+    }
+
+    .payment-form {
+        padding: 15px 0;
     }
 }
